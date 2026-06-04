@@ -1,0 +1,12 @@
+[project]
+name = "agent-dashboard-mcp"
+version = "0.1.0"
+description = "MCP server that exposes a self-hosted multi-agent dashboard API (memory, kanban, inter-agent messaging, daily log, bot status) as MCP tools."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.27.1",
+]
+
+[project.scripts]
+agent-dashboard-mcp = "server:main"
